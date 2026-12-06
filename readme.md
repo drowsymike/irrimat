@@ -1,8 +1,8 @@
 # Irrimat. Microcontroller-based device for watering indoor plants
 
-![Cover](./pics/repo_cover.png "Cover")
-
 ## Preamble
+
+![Cover](./pics/repo_cover.png "Cover")
 
 **Google Gemini and Google AI Search neural networks were used for programming, document analysis, electronic circuit board layout design, and writing notes for the device.**
 
@@ -31,5 +31,11 @@ The rights to the information sources I have used belong to their respective own
   - [Main site](https://www.overleaf.com/)
   - [Template's page](https://www.overleaf.com/articles/documentation-for-refart-and-refrep/dmbhsmmshcjx)
   - [Template's author page](https://www.ctan.org/pkg/refman)
+- NINIGI (Transfer Multisort Elektronik Sp. z o.o.)
+  - [Main site](https://ninigi.com/pl/pl/page/1097/kontakt)
+  - [Transfer Multisort Elektronik Sp. z o.o. official site](https://www.tme.eu/)
+  - [Joystick's original product page](https://ninigi.com/gb/en/product/ninigi/joysticks/micro-joy-a/100493)
 
 ## blah
+
+![Cover](./pics/repo_cover2.png "Cover")
