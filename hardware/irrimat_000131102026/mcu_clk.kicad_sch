@@ -730,7 +730,7 @@
 				)
 			)
 		)
-		(property "Value" "20pF"
+		(property "Value" "10pF"
 			(at 133.35 121.92 90)
 			(effects
 				(font
@@ -1200,7 +1200,7 @@
 				)
 			)
 		)
-		(property "Value" "20pF"
+		(property "Value" "10pF"
 			(at 133.35 107.95 90)
 			(effects
 				(font
